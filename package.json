@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/module-deps",
-  "version": "6.2.14",
+  "version": "6.2.15",
   "files": [
     "bin",
     "index.js",

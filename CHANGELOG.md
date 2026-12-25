@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](http://semver.org/).
 
+## [6.2.15](https://github.com/unabandoned/module-deps/compare/module-deps-v6.2.14...module-deps-v6.2.15) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#75](https://github.com/unabandoned/module-deps/issues/75)) ([05ad83c](https://github.com/unabandoned/module-deps/commit/05ad83c6fbfa6ad4f088979ff97868928d749c64))
+
 ## [6.2.14](https://github.com/unabandoned/module-deps/compare/module-deps-v6.2.13...module-deps-v6.2.14) (2026-11-07)
 
 
