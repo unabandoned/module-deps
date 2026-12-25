@@ -2,7 +2,6 @@
   "name": "@unabandoned/module-deps",
   "version": "6.2.14",
   "files": [
-    "CHANGELOG.md",
     "bin",
     "index.js",
     "lib"
