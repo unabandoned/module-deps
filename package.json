@@ -54,5 +54,11 @@
     "email": "mail@substack.net",
     "url": "http://substack.net"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {
+    "buffer": "npm:@unabandoned/buffer@^6.0.9",
+    "events": "npm:@unabandoned/events@^3.3.8",
+    "readable-stream": "npm:@unabandoned/readable-stream@^4.8.6",
+    "string_decoder": "npm:@unabandoned/string_decoder@^1.4.4"
+  }
 }
