@@ -43,7 +43,7 @@
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "browser-pack": "npm:@unabandoned/browser-pack@6.1.7",
-    "through2": "5.0.14"
+    "through2": "5.0.15"
   },
   "scripts": {
     "prepare": "git config core.hooksPath .githooks || true",
