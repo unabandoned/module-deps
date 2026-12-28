@@ -42,7 +42,7 @@
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
-    "browser-pack": "npm:@unabandoned/browser-pack@6.1.7",
+    "browser-pack": "npm:@unabandoned/browser-pack@6.1.8",
     "through2": "5.0.15"
   },
   "scripts": {
